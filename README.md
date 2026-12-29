@@ -1,6 +1,6 @@
 # Twisted Porcus of Mutilation
 
-A first-person survival horror game made in Unity 6 (URP) by team **Magicians For Hire** for CS 6457 Video Game Design at Georgia Tech (Fall 2026).
+A first-person survival horror game made in Unity 6 (URP) 
 
 ## Overview
 Twisted Porcus of Mutilation is a 3D horror game inspired by Resident Evil and 1980s/90s hospitals. You wake up alone in an abandoned hospital overrun by monsters created by Dr. Halloway, a surgeon fused with alien goo and pigs. Explore the hospital, find keys to unlock new areas, defeat three mini-bosses for the master keys to the auditorium, and face Dr. Halloway to get the Master Key and escape.
